@@ -1,0 +1,1 @@
+ALTER TABLE public.channels ADD COLUMN IF NOT EXISTS backup_stream_urls text[] NOT NULL DEFAULT '{}'::text[];
